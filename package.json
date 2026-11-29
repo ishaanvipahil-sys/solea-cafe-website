@@ -1,1 +1,0 @@
-{"name":"solea-cafe-project","version":"1.0.0","private":true,"description":"SŌLÉA Café website with AI concierge and saved booking requests","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
